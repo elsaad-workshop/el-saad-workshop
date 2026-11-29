@@ -268,3 +268,25 @@ h1, h2, h3, p { margin: 0; }
 @media (max-width: 767px) {
   .g-hero-b { bottom: calc(6% + 190px); inset-inline-end: 150px; }
 }
+
+/* mobile fit: never scroll sideways, centered nav */
+html { overflow-x: clip; max-width: 100%; }
+body { overflow-x: clip; max-width: 100%; }
+@media (max-width: 767px) {
+  .js .reveal[data-anim="right"], .js .reveal[data-anim="left"], .js .reveal[data-anim="head"] { transform: translateY(24px); }
+  .branches { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .branch { padding: 16px 14px; }
+  .branch h2 { font-size: 18px; margin: 8px 0 2px; }
+  .branch-tag { font-size: 14px; line-height: 1.5; }
+  .branch p:not(.branch-tag) { font-size: 13.5px; line-height: 1.65; }
+  .branch .num { width: 30px; height: 30px; font-size: 14px; }
+  .branch .go { font-size: 14px; }
+  .machines { grid-template-columns: 1fr 1fr; gap: 10px; align-items: stretch; }
+  .machine { min-width: 0; }
+  .shots { grid-template-columns: 1fr; gap: 2px; }
+  .shot img { aspect-ratio: 4 / 3; }
+  .machine-body { padding: 14px 12px 16px; }
+  .machine-body h3 { font-size: 17px; line-height: 1.45; margin: 8px 0 6px; }
+  .machine-body p { font-size: 13.5px; line-height: 1.7; }
+  .chip { width: 28px; height: 28px; font-size: 14px; }
+}
